@@ -3,10 +3,14 @@ import json
 import re
 import unicodedata
 import requests
+
 from bs4 import BeautifulSoup
 from pathlib import Path
+from difflib import SequenceMatcher
+
 
 BASE_URL = "https://www.hitlisten.nu/default.asp"
+
 
 def fetch_chart(chart, expected_count):
 
@@ -37,7 +41,7 @@ def fetch_chart(chart, expected_count):
 
     tracks = []
 
-    for i in range(len(lines) - 5):
+    for i in range(len(lines) - 7):
 
         if (
             lines[i] == "3"
@@ -45,6 +49,7 @@ def fetch_chart(chart, expected_count):
             and lines[i + 4] == "5"
             and lines[i + 5].isdigit()
         ):
+
             artist = lines[i + 6]
             title = lines[i + 7]
 
@@ -68,40 +73,138 @@ def normalize(value):
 
     value = unicodedata.normalize("NFKC", value)
     value = value.casefold()
-    value = re.sub(r"\b(feat|ft|featuring)\b\.?", "&", value)
+
+    value = re.sub(
+        r"\b(feat|ft|featuring)\b\.?", "&", value
+    )
+
     value = re.sub(r"\band\b", "&", value)
     value = re.sub(r"[^\w]", "", value)
 
     return value
 
 
+def similarity(a, b):
+
+    return SequenceMatcher(
+        None, a, b, autojunk=False
+    ).ratio()
+
+
+def version_tags(title):
+
+    return set(re.findall(
+        r"\b(remix|live|acoustic|instrumental|"
+        r"remaster(?:ed)?|sped up|slowed|"
+        r"radio edit|extended|demo)\b",
+        title.casefold()
+    ))
+
+
+def same_track(a, b):
+
+    artist_a = normalize(a["artists"])
+    artist_b = normalize(b["artists"])
+
+    title_a = normalize(a["title"])
+    title_b = normalize(b["title"])
+
+    if not all([artist_a, artist_b, title_a, title_b]):
+        return False
+
+    # Keep different versions separate
+    if version_tags(a["title"]) != version_tags(b["title"]):
+        return False
+
+    # Exact match after normalization
+    if artist_a == artist_b and title_a == title_b:
+        return True
+
+    # Same artist, slightly different title
+    if artist_a == artist_b:
+
+        short, long = sorted(
+            [title_a, title_b], key=len
+        )
+
+        # Truncated title
+        if (
+            len(short) >= 15
+            and long.startswith(short)
+            and len(long) - len(short) <= 3
+        ):
+            return True
+
+        # Minor spelling error in title
+        if (
+            len(short) >= 12
+            and abs(len(title_a) - len(title_b)) <= 2
+            and similarity(title_a, title_b) >= 0.94
+        ):
+            return True
+
+    # Identical title, minor artist spelling error
+    if (
+        title_a == title_b
+        and len(title_a) >= 10
+        and min(len(artist_a), len(artist_b)) >= 8
+        and similarity(artist_a, artist_b) >= 0.94
+    ):
+        return True
+
+    return False
+
+
 def merge_charts(charts):
 
-    merged = {}
+    merged = []
 
-    for chart in charts:
+    for chart_index, chart in enumerate(charts):
 
         size = len(chart)
 
         for rank, track in enumerate(chart, start=1):
 
-            key = (
-                normalize(track["artists"]),
-                normalize(track["title"])
-            )
-
             score = 40 * (size - rank + 1) / size
 
-            if key not in merged:
-                merged[key] = {
-                    "track": track,
-                    "score": 0
-                }
+            existing = next(
+                (
+                    item for item in merged
+                    if chart_index not in item["sources"]
+                    and same_track(item["track"], track)
+                ),
+                None
+            )
 
-            merged[key]["score"] += score
+            if existing is None:
+
+                merged.append({
+                    "track": track.copy(),
+                    "score": score,
+                    "sources": {chart_index}
+                })
+
+            else:
+
+                print(
+                    "DUPLICATE: "
+                    f"{existing['track']['artists']} - "
+                    f"{existing['track']['title']} / "
+                    f"{track['artists']} - "
+                    f"{track['title']}"
+                )
+
+                existing["score"] += score
+                existing["sources"].add(chart_index)
+
+                # Keep the more complete title
+                if len(track["title"]) > len(
+                    existing["track"]["title"]
+                ):
+                    existing["track"]["title"] = track["title"]
 
     ranked = sorted(
-        merged.values(),
+        merged,
         key=lambda item: item["score"],
         reverse=True
     )
@@ -109,10 +212,18 @@ def merge_charts(charts):
     return [item["track"] for item in ranked]
 
 
+# Fetch both charts
+
 streaming = fetch_chart("t40", 40)
 airplay = fetch_chart("airplay", 20)
 
+
+# Merge, remove duplicates and rank tracks
+
 tracks = merge_charts([streaming, airplay])
+
+
+# Generate Soundiiz-compatible JSON
 
 playlist = {
     "title": "Hits i Danmark",
@@ -124,13 +235,25 @@ playlist = {
     "tracklist": tracks
 }
 
+
+# Save playlist
+
 Path("hits-danmark.json").write_text(
-    json.dumps(playlist, ensure_ascii=False, indent=2),
+    json.dumps(
+        playlist,
+        ensure_ascii=False,
+        indent=2
+    ) + "\n",
     encoding="utf-8"
 )
 
+
+# Print results
+
+print()
 print(f"Total unique tracks: {len(tracks)}")
 print(f"Duplicates removed: {60 - len(tracks)}")
+print()
 
 for rank, track in enumerate(tracks, start=1):
     print(f"{rank}. {track['artists']} - {track['title']}")
