@@ -69,6 +69,77 @@ def fetch_chart(chart, expected_count):
     return tracks
 
 
+# Clean metadata for Soundiiz
+
+def clean_artist(artist):
+
+    artist = unicodedata.normalize("NFC", artist)
+
+    artist = re.split(
+        r"\s*[\(\[]?\s+\b(?:feat\.?|ft\.?|featuring)\s+"
+        r"|\s*[\(\[]\s*(?:feat\.?|ft\.?|featuring)\s+",
+        artist,
+        maxsplit=1,
+        flags=re.IGNORECASE
+    )[0]
+
+    return artist.strip()
+
+
+def clean_title(title):
+
+    title = unicodedata.normalize("NFC", title)
+
+    # Remove featured artists in brackets
+    title = re.sub(
+        r"\s*[\(\[]\s*(?:feat\.?|ft\.?|featuring)"
+        r"\s+[^\)\]]*[\)\]]",
+        "",
+        title,
+        flags=re.IGNORECASE
+    )
+
+    # Remove unbracketed featured artists,
+    # while preserving subsequent version tags
+    title = re.sub(
+        r"\s+(?:feat\.?|ft\.?|featuring)\s+"
+        r"[^\(\[]+",
+        "",
+        title,
+        flags=re.IGNORECASE
+    )
+
+    title = re.sub(r"\s+", " ", title)
+
+    return title.strip()
+
+
+def clean_track(track):
+
+    cleaned = {
+        "artists": clean_artist(track["artists"]),
+        "title": clean_title(track["title"])
+    }
+
+    # Never replace valid metadata with empty strings
+    for field in ("artists", "title"):
+        if not cleaned[field]:
+            cleaned[field] = track[field]
+
+    if cleaned != track:
+
+        print(
+            "METADATA CLEANED: "
+            f"{track['artists']} - {track['title']}"
+            " --> "
+            f"{cleaned['artists']} - {cleaned['title']}"
+        )
+
+    return cleaned
+
+
+# Normalize metadata for duplicate detection
+
 def normalize(value):
 
     value = unicodedata.normalize("NFKC", value)
@@ -155,6 +226,8 @@ def same_track(a, b):
     return False
 
 
+# Merge charts and calculate ranking
+
 def merge_charts(charts):
 
     merged = []
@@ -163,7 +236,9 @@ def merge_charts(charts):
 
         size = len(chart)
 
-        for rank, track in enumerate(chart, start=1):
+        for rank, original_track in enumerate(chart, start=1):
+
+            track = clean_track(original_track)
 
             score = 40 * (size - rank + 1) / size
 
@@ -218,7 +293,7 @@ streaming = fetch_chart("t40", 40)
 airplay = fetch_chart("airplay", 20)
 
 
-# Merge, remove duplicates and rank tracks
+# Clean, merge, remove duplicates and rank
 
 tracks = merge_charts([streaming, airplay])
 
