@@ -3,104 +3,100 @@
   "description": "Danmarks aktuelle streaming- og radiohits. Baseret på Track Top-40 og Airplay Top-20 fra Hitlisten.nu. Opdateres automatisk.",
   "tracklist": [
     {
-      "artists": "JAMIE MILLER",
-      "title": "BABYDOLL"
-    },
-    {
-      "artists": "CHRISTOPHER",
-      "title": "ELSKER DIG SÅ MEGET JEG KU´ GÅ I STYKKER"
-    },
-    {
-      "artists": "UKENDT KUNSTNER",
-      "title": "KØBENHAVN"
+      "artists": "MARIAH CAREY",
+      "title": "ALL I WANT FOR CHRISTMAS"
     },
     {
       "artists": "WHAM!",
       "title": "LAST CHRISTMAS"
     },
     {
-      "artists": "MARIAH CAREY",
-      "title": "ALL I WANT FOR CHRISTMAS"
-    },
-    {
-      "artists": "BERG",
-      "title": "HVEM ER DET DER GRÆDER NU?"
-    },
-    {
-      "artists": "BURHAN G & FRIDA BRYGMANN",
-      "title": "TINKA"
-    },
-    {
       "artists": "MADS LANGER",
       "title": "I EN STJERNEREGN AF SNE"
-    },
-    {
-      "artists": "MALTE EBERT & MUMLE",
-      "title": "VAGABOND"
-    },
-    {
-      "artists": "MALTE EBERT",
-      "title": "JULEHJERTETS HEMMELIGHED"
-    },
-    {
-      "artists": "RASMUS SEEBACH",
-      "title": "DER´ NOGET I DECEMBER"
-    },
-    {
-      "artists": "RASMUS SEEBACH",
-      "title": "LILLE STORE VERDEN"
     },
     {
       "artists": "ARIANA GRANDE",
       "title": "SANTA TELL ME"
     },
     {
-      "artists": "KATINKA",
-      "title": "JEG HAR IK TABT MIG"
+      "artists": "CHRISTOPHER",
+      "title": "ELSKER DIG SÅ MEGET JEG KU´ GÅ I STYKKE"
     },
     {
-      "artists": "S.O.A.P./JUICE/CHRISTINA/REMEE",
-      "title": "LET LOVE BE LOVE"
-    },
-    {
-      "artists": "SHAKIN STEVENS",
-      "title": "MERRY CHRISTMAS EVERYONE"
-    },
-    {
-      "artists": "SHAKIRA & BURNA BOY",
-      "title": "DAI DAI"
-    },
-    {
-      "artists": "JUSTIN BIEBER",
-      "title": "MISTLETOE"
-    },
-    {
-      "artists": "HJALMER",
-      "title": "KONGESPIL"
+      "artists": "BURHAN G & FRIDA BRYGMANN",
+      "title": "TINKA"
     },
     {
       "artists": "TAYLOR SWIFT",
       "title": "PATIENT ZERO"
     },
     {
-      "artists": "TATE MCRAE",
-      "title": "HOUSEWIFE"
+      "artists": "MALTE EBERT",
+      "title": "JULEHJERTETS HEMMELIGHED"
     },
     {
-      "artists": "PAGE FOUR",
-      "title": "KOLDT UDENFOR"
+      "artists": "BERG",
+      "title": "HVEM ER DET DER GRÆDER NU?"
+    },
+    {
+      "artists": "RASMUS SEEBACH",
+      "title": "DER´ NOGET I DECEMBER"
+    },
+    {
+      "artists": "SHAKIN STEVENS",
+      "title": "MERRY CHRISTMAS EVERYONE"
     },
     {
       "artists": "URO",
       "title": "NIRVANA"
     },
     {
+      "artists": "UKENDT KUNSTNER",
+      "title": "KØBENHAVN"
+    },
+    {
+      "artists": "S.O.A.P./JUICE/CHRISTINA/REMEE",
+      "title": "LET LOVE BE LOVE"
+    },
+    {
+      "artists": "RASMUS SEEBACH",
+      "title": "LILLE STORE VERDEN"
+    },
+    {
+      "artists": "HJALMER",
+      "title": "KONGESPIL"
+    },
+    {
+      "artists": "JUSTIN BIEBER",
+      "title": "MISTLETOE"
+    },
+    {
+      "artists": "ASHE",
+      "title": "STOP THE WEDDING!"
+    },
+    {
       "artists": "BRITNEY SPEARS",
       "title": "MY ONLY WISH (THIS YEAR)"
     },
     {
-      "artists": "ARIANA GRANDE",
-      "title": "HATE THAT I MADE YOU LOVE ME"
+      "artists": "PAGE FOUR",
+      "title": "KOLDT UDENFOR"
+    },
+    {
+      "artists": "JAMIE MILLER",
+      "title": "BABYDOLL"
+    },
+    {
+      "artists": "CHRIS REA",
+      "title": "DRIVING HOME FOR CHRISTMAS"
+    },
+    {
+      "artists": "THOMAS HELMIG & SØS FENGER",
+      "title": "NÅR SNEEN FALDER"
+    },
+    {
+      "artists": "JADA",
+      "title": "DREAMING OF YOU, DREAMING OF ME"
     },
     {
       "artists": "BOBBY HELMS",
@@ -111,100 +107,56 @@
       "title": "JESUS & JOSEFINE"
     },
     {
-      "artists": "KATSEYE",
-      "title": "ANIMAL"
-    },
-    {
-      "artists": "JUSTICE",
-      "title": "FLOWER IN A HURRICANE"
-    },
-    {
-      "artists": "THOMAS HELMIG & SØS FENGER",
-      "title": "NÅR SNEEN FALDER"
-    },
-    {
-      "artists": "GRACIE ABRAMS",
-      "title": "HIT THE WALL"
-    },
-    {
-      "artists": "CHRIS REA",
-      "title": "DRIVING HOME FOR CHRISTMAS"
+      "artists": "SHAKIRA & BURNA BOY",
+      "title": "DAI DAI"
     },
     {
       "artists": "GULDDRENG",
       "title": "GULD JUL"
     },
     {
-      "artists": "JADA",
-      "title": "DREAMING OF YOU, DREAMING OF ME"
-    },
-    {
       "artists": "BRENDA LEE",
       "title": "ROCKIN´ AROUND THE CHRISTMAS TREE"
     },
     {
-      "artists": "KELLY CLARKSON",
-      "title": "UNDERNEATH THE TREE"
-    },
-    {
-      "artists": "ALEX WARREN",
-      "title": "EMERALD EYES"
-    },
-    {
-      "artists": "SIA",
-      "title": "SNOWMAN"
-    },
-    {
-      "artists": "KEDDE & JONAH BLACKSMITH",
-      "title": "KENDER DU DET"
+      "artists": "KATINKA",
+      "title": "JEG HAR IK TABT MIG"
     },
     {
       "artists": "MICHAEL BUBLE",
       "title": "IT´S BEGINNING TO LOOK A LOT LIKE CHRIST"
     },
     {
-      "artists": "DICTE",
-      "title": "DRØMTE MIG EN LILLE DRØM"
-    },
-    {
-      "artists": "SVEA S",
-      "title": "VILL HA DIG"
-    },
-    {
-      "artists": "CHRISTOPHER",
-      "title": "VALDES JUL"
-    },
-    {
-      "artists": "KAROLINE MOUSING",
-      "title": "SYGT JEG STADIG SAVNER DIG"
-    },
-    {
-      "artists": "SOMBR",
-      "title": "MY BODY ISN´T READY"
-    },
-    {
-      "artists": "CHRISTOPHER",
-      "title": "ALDRIG IGEN"
-    },
-    {
-      "artists": "GULDIMUND & SAVEUS",
-      "title": "VIL DU NOGET?"
+      "artists": "KELLY CLARKSON",
+      "title": "UNDERNEATH THE TREE"
     },
     {
       "artists": "BURHAN G",
       "title": "SUPERNAR"
     },
     {
-      "artists": "THE MINDS OF 99",
-      "title": "9MM"
+      "artists": "CHRISTOPHER",
+      "title": "VALDES JUL"
     },
     {
-      "artists": "CAROLINE CASTELL",
-      "title": "TIDSREJSEN"
+      "artists": "SIA",
+      "title": "SNOWMAN"
     },
     {
-      "artists": "MILLE",
-      "title": "GØR NOGET"
+      "artists": "ALEX WARREN",
+      "title": "EMERALD EYES"
+    },
+    {
+      "artists": "DICTE",
+      "title": "DRØMTE MIG EN LILLE DRØM"
+    },
+    {
+      "artists": "BAND AID",
+      "title": "DO THEY KNOW IT´S CHRISTMAS?"
+    },
+    {
+      "artists": "SVEA S, OOCHIE",
+      "title": "VILL HA DIG"
     },
     {
       "artists": "JUL PÅ VESTERBRO",
@@ -215,20 +167,64 @@
       "title": "TAG MIG MED"
     },
     {
-      "artists": "RUNE RASK HAMPENBERG BLÆST ADAAM",
-      "title": "EN SOM DIG"
+      "artists": "MILLE",
+      "title": "GØR NOGET"
     },
     {
-      "artists": "KUNDO",
-      "title": "SHEN MAO"
+      "artists": "SHU-BI-DUA",
+      "title": "DEN HIMMELBLÅ"
     },
     {
-      "artists": "ANNIKA",
-      "title": "HVIS JEG ER UDEN DIG"
+      "artists": "CAROLINE CASTELL",
+      "title": "TIDSREJSEN"
     },
     {
-      "artists": "BAND AID",
-      "title": "DO THEY KNOW IT´S CHRISTMAS?"
+      "artists": "MALTE EBERT & MUMLE",
+      "title": "VAGABOND"
+    },
+    {
+      "artists": "MC EINAR",
+      "title": "JUL - DET COOL"
+    },
+    {
+      "artists": "DEAN MARTIN",
+      "title": "LET IT SNOW! LET IT SNOW! LET IT SNOW!"
+    },
+    {
+      "artists": "JOEY MOE",
+      "title": "HEY MOR"
+    },
+    {
+      "artists": "ANDY WILLIAMS",
+      "title": "IT´S THE MOST WONDERFUL TIME OF THE YEAR"
+    },
+    {
+      "artists": "KATSEYE",
+      "title": "ANIMAL"
+    },
+    {
+      "artists": "BURHAN G",
+      "title": "NU ER DET JUL (NISSEBANDEN)"
+    },
+    {
+      "artists": "JOSÉ FELICIANO",
+      "title": "FELIZ NAVIDAD"
+    },
+    {
+      "artists": "THE RONETTES",
+      "title": "SLEIGH RIDE"
+    },
+    {
+      "artists": "CAROLINE CASTELL & JONAH BLACKSMITH",
+      "title": "TIDSREJSEN 2"
+    },
+    {
+      "artists": "SOMBR",
+      "title": "MY BODY ISN´T READY"
+    },
+    {
+      "artists": "DRENGENE FRA ANGORA",
+      "title": "JUL I ANGORA"
     }
   ]
 }
