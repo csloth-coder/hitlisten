@@ -3,7 +3,8 @@ name: Update Hits i Danmark
 
 on:
   schedule:
-    - cron: '15 5 * * *'
+    - cron: '15 2 * * *'
+    timezone: 'Europe/Copenhagen'
   workflow_dispatch:
 
 permissions:
