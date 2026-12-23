@@ -3,16 +3,32 @@
   "description": "Danmarks aktuelle streaming- og radiohits. Baseret på Track Top-40 og Airplay Top-20 fra Hitlisten.nu. Opdateres automatisk.",
   "tracklist": [
     {
-      "artists": "MARIAH CAREY",
-      "title": "ALL I WANT FOR CHRISTMAS"
-    },
-    {
       "artists": "WHAM!",
       "title": "LAST CHRISTMAS"
     },
     {
       "artists": "MADS LANGER",
       "title": "I EN STJERNEREGN AF SNE"
+    },
+    {
+      "artists": "MARIAH CAREY",
+      "title": "ALL I WANT FOR CHRISTMAS"
+    },
+    {
+      "artists": "ARIANA GRANDE",
+      "title": "SANTA TELL ME"
+    },
+    {
+      "artists": "RASMUS SEEBACH",
+      "title": "DER´ NOGET I DECEMBER"
+    },
+    {
+      "artists": "SIA",
+      "title": "SNOWMAN"
+    },
+    {
+      "artists": "CHRISTOPHER",
+      "title": "LARGER THAN LIFE"
     },
     {
       "artists": "BURHAN G & FRIDA BRYGMANN",
@@ -23,136 +39,104 @@
       "title": "JULEHJERTETS HEMMELIGHED"
     },
     {
-      "artists": "JAMIE MILLER",
-      "title": "BABYDOLL"
+      "artists": "PIL",
+      "title": "EN AF DIG"
     },
     {
-      "artists": "RASMUS SEEBACH",
-      "title": "DER´ NOGET I DECEMBER"
-    },
-    {
-      "artists": "ARIANA GRANDE",
-      "title": "SANTA TELL ME"
-    },
-    {
-      "artists": "ASHE",
-      "title": "STOP THE WEDDING!"
+      "artists": "JUSTICE",
+      "title": "FLOWER IN A HURRICANE"
     },
     {
       "artists": "SHAKIN STEVENS",
       "title": "MERRY CHRISTMAS EVERYONE"
     },
     {
-      "artists": "RASMUS SEEBACH",
-      "title": "LILLE STORE VERDEN"
-    },
-    {
-      "artists": "URO",
-      "title": "NIRVANA"
-    },
-    {
-      "artists": "S.O.A.P./JUICE/CHRISTINA/REMEE",
-      "title": "LET LOVE BE LOVE"
-    },
-    {
-      "artists": "HJALMER",
-      "title": "KONGESPIL"
-    },
-    {
-      "artists": "BERG",
-      "title": "HVEM ER DET DER GRÆDER NU?"
-    },
-    {
-      "artists": "JUSTIN BIEBER",
-      "title": "MISTLETOE"
+      "artists": "FINN ASKEW",
+      "title": "MUSIC ALL OVER HER BODY"
     },
     {
       "artists": "CHRIS REA",
       "title": "DRIVING HOME FOR CHRISTMAS"
     },
     {
-      "artists": "JADA",
-      "title": "DREAMING OF YOU, DREAMING OF ME"
+      "artists": "RASMUS SEEBACH",
+      "title": "LILLE STORE VERDEN"
     },
     {
-      "artists": "PIL",
-      "title": "EN AF DIG"
+      "artists": "ASHE",
+      "title": "STOP THE WEDDING!"
     },
     {
-      "artists": "BRITNEY SPEARS",
-      "title": "MY ONLY WISH (THIS YEAR)"
+      "artists": "HJALMER",
+      "title": "KONGESPIL"
     },
     {
-      "artists": "TAYLOR SWIFT",
-      "title": "PATIENT ZERO"
+      "artists": "S.O.A.P./JUICE/CHRISTINA/REMEE",
+      "title": "LET LOVE BE LOVE"
     },
     {
-      "artists": "UKENDT KUNSTNER",
-      "title": "KØBENHAVN"
-    },
-    {
-      "artists": "SIA",
-      "title": "SNOWMAN"
-    },
-    {
-      "artists": "JULIE BERTHELSEN & MARTIN BRYGMANN",
-      "title": "JESUS & JOSEFINE"
-    },
-    {
-      "artists": "CHRISTOPHER",
-      "title": "LARGER THAN LIFE"
-    },
-    {
-      "artists": "BOBBY HELMS",
-      "title": "JINGLE BELL ROCK"
-    },
-    {
-      "artists": "THOMAS HELMIG & SØS FENGER",
-      "title": "NÅR SNEEN FALDER"
-    },
-    {
-      "artists": "BURHAN G",
-      "title": "SUPERNAR"
-    },
-    {
-      "artists": "PAGE FOUR",
-      "title": "KOLDT UDENFOR"
-    },
-    {
-      "artists": "MICHAEL BUBLE",
-      "title": "IT´S BEGINNING TO LOOK A LOT LIKE CHRIST"
-    },
-    {
-      "artists": "MILLE",
-      "title": "GØR NOGET"
-    },
-    {
-      "artists": "BRENDA LEE",
-      "title": "ROCKIN´ AROUND THE CHRISTMAS TREE"
-    },
-    {
-      "artists": "FINN ASKEW",
-      "title": "MUSIC ALL OVER HER BODY"
-    },
-    {
-      "artists": "GULDDRENG",
-      "title": "GULD JUL"
-    },
-    {
-      "artists": "KATINKA",
-      "title": "JEG HAR IK TABT MIG"
-    },
-    {
-      "artists": "CHRISTOPHER",
-      "title": "VALDES JUL"
+      "artists": "JAMIE MILLER",
+      "title": "BABYDOLL"
     },
     {
       "artists": "BAND AID",
       "title": "DO THEY KNOW IT´S CHRISTMAS?"
     },
     {
-      "artists": "KATSEYE",
-      "title": "ANIMAL"
+      "artists": "JUSTIN BIEBER",
+      "title": "MISTLETOE"
+    },
+    {
+      "artists": "BERG",
+      "title": "HVEM ER DET DER GRÆDER NU?"
+    },
+    {
+      "artists": "BOBBY HELMS",
+      "title": "JINGLE BELL ROCK"
+    },
+    {
+      "artists": "JULIE BERTHELSEN & MARTIN BRYGMANN",
+      "title": "JESUS & JOSEFINE"
+    },
+    {
+      "artists": "SOFIE1998",
+      "title": "DEN STORE JULEFORTÆLLING"
+    },
+    {
+      "artists": "SHAKIRA & BURNA BOY",
+      "title": "DAI DAI"
+    },
+    {
+      "artists": "BRITNEY SPEARS",
+      "title": "MY ONLY WISH (THIS YEAR)"
+    },
+    {
+      "artists": "BRENDA LEE",
+      "title": "ROCKIN´ AROUND THE CHRISTMAS TREE"
+    },
+    {
+      "artists": "MICHAEL BUBLE",
+      "title": "IT´S BEGINNING TO LOOK A LOT LIKE CHRIST"
+    },
+    {
+      "artists": "JADA",
+      "title": "DREAMING OF YOU, DREAMING OF ME"
+    },
+    {
+      "artists": "THOMAS HELMIG & SØS FENGER",
+      "title": "NÅR SNEEN FALDER"
+    },
+    {
+      "artists": "PAGE FOUR",
+      "title": "KOLDT UDENFOR"
+    },
+    {
+      "artists": "URO",
+      "title": "NIRVANA"
+    },
+    {
+      "artists": "GULDDRENG",
+      "title": "GULD JUL"
     },
     {
       "artists": "KELLY CLARKSON",
@@ -163,48 +147,56 @@
       "title": "JUL PÅ VESTERBRO"
     },
     {
-      "artists": "MALTE EBERT & MUMLE",
-      "title": "VAGABOND"
-    },
-    {
-      "artists": "DICTE",
-      "title": "DRØMTE MIG EN LILLE DRØM"
+      "artists": "CHRISTOPHER",
+      "title": "VALDES JUL"
     },
     {
       "artists": "SHU-BI-DUA",
       "title": "DEN HIMMELBLÅ"
     },
     {
-      "artists": "SHAKIRA & BURNA BOY",
-      "title": "DAI DAI"
+      "artists": "MALTE EBERT & MUMLE",
+      "title": "VAGABOND"
+    },
+    {
+      "artists": "UKENDT KUNSTNER",
+      "title": "KØBENHAVN"
+    },
+    {
+      "artists": "DICTE",
+      "title": "DRØMTE MIG EN LILLE DRØM"
     },
     {
       "artists": "DEAN MARTIN",
       "title": "LET IT SNOW! LET IT SNOW! LET IT SNOW!"
     },
     {
+      "artists": "MC EINAR",
+      "title": "JUL - DET COOL"
+    },
+    {
       "artists": "ANDY WILLIAMS",
       "title": "IT´S THE MOST WONDERFUL TIME OF THE YEAR"
     },
     {
-      "artists": "ALEX WARREN",
-      "title": "EMERALD EYES"
-    },
-    {
-      "artists": "MC EINAR",
-      "title": "JUL - DET COOL"
+      "artists": "TAYLOR SWIFT",
+      "title": "PATIENT ZERO"
     },
     {
       "artists": "CAROLINE CASTELL",
       "title": "TIDSREJSEN"
     },
     {
-      "artists": "MADS LANGER",
-      "title": "TAG MIG MED"
+      "artists": "JOHN & YOKO AND THE PLASTIC ON",
+      "title": "HAPPY XMAS (WAR IS OVER)"
     },
     {
-      "artists": "JOEY MOE",
-      "title": "HEY MOR"
+      "artists": "JOSÉ FELICIANO",
+      "title": "FELIZ NAVIDAD"
+    },
+    {
+      "artists": "MADS LANGER",
+      "title": "TAG MIG MED"
     },
     {
       "artists": "SVEA S, OOCHIE",
@@ -213,18 +205,6 @@
     {
       "artists": "BURHAN G",
       "title": "NU ER DET JUL (NISSEBANDEN)"
-    },
-    {
-      "artists": "JOHN & YOKO AND THE PLASTIC ON",
-      "title": "HAPPY XMAS (WAR IS OVER)"
-    },
-    {
-      "artists": "SOFIE1998",
-      "title": "DEN STORE JULEFORTÆLLING"
-    },
-    {
-      "artists": "JOSÉ FELICIANO",
-      "title": "FELIZ NAVIDAD"
     }
   ]
 }
